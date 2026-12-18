@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>GhostTrace — Un Fantasma en el Sistema</title>
+<meta name="description" content="GhostTrace: matamarcianos lateral. El fantasma sigue la ruta de un paquete, salto a salto, limpiando el malware hasta el servidor. Se juega con mando, con teclado o con el mando de la tele.">
+<link rel="icon" href="img/logo.png">
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden}
+#marco{position:fixed;top:0;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center}
+canvas{position:absolute;image-rendering:pixelated;image-rendering:crisp-edges}
+#ui{pointer-events:none}
+noscript{color:#fff;font:20px sans-serif}
+</style>
+</head>
+<body>
+<div id="marco"><canvas id="juego" width="480" height="270"></canvas><canvas id="ui"></canvas></div>
+<noscript>GhostTrace necesita JavaScript.</noscript>
+<!-- traductor de mandos de GhostJuegos (mismo dominio en GitHub Pages); si no está, se usa el mando tal cual -->
+<script src="/GhostJuegos/js/mando.js"></script>
+<script src="js/entrada.js"></script>
+<script src="js/sonido.js"></script>
+<script src="js/graficos.js"></script>
+<script src="js/saltos.js"></script>
+<script src="js/juego.js"></script>
+</body>
+</html>
